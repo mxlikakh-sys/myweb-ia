@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MyWeb IA - Ton site pro en 2 minutes, grâce à l'IA</title>
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#faf6ff;color:#111}
+.top{max-width:1080px;margin:0 auto;padding:18px 16px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;font-size:22px}.logo span{color:#7c3aed}.badge-top{background:#fff;border:1px solid #eee;padding:6px 12px;border-radius:999px;font-size:12px}
+.hero{max-width:1080px;margin:0 auto;padding:24px 16px;display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.hero h1{font-size:44px;line-height:1.05;margin:8px 0}.hero h1 i{color:#7c3aed;font-style:normal}
+.hero p{color:#555;line-height:1.6}.pill{display:inline-block;background:#fff;border:1px solid #eee;padding:6px 12px;border-radius:999px;font-size:13px}
+.btn{display:inline-block;background:#7c3aed;color:#fff;padding:13px 20px;border-radius:999px;text-decoration:none;font-weight:800;margin-right:8px}.btn.white{background:#fff;color:#111;border:1px solid #ddd}
+.demo{background:#fff;border-radius:18px;box-shadow:0 12px 40px rgba(0,0,0,.08);padding:14px}.demo-top{font-size:11px;color:#888}.demo h3{margin:6px 0 4px}.demo .cta{background:#8a4a2b;color:#fff;display:inline-block;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.card{background:#fff;border-radius:18px;padding:22px;margin:18px 0;box-shadow:0 4px 20px rgba(0,0,0,.04)}
+label{font-weight:700;display:block;margin:14px 0 6px}input,select{width:100%;padding:13px;border:1px solid #e5e5e5;border-radius:12px;font-size:16px;background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.price{font-size:34px;font-weight:900}.small{font-size:13px;color:#666}.wrap{max-width:1080px;margin:0 auto;padding:0 16px 40px}
+.preview{border:2px dashed #e9d5ff;border-radius:16px;padding:16px;background:#fdfaff;margin-top:14px}
+.footer{text-align:center;padding:20px;color:#888;font-size:13px}
+</style></head><body>
+<div class="top"><div class="logo">MyWeb<span>.IA</span></div><div class="badge-top">✦ PENSÉ POUR LES COMMERÇANTS & ARTISANS</div></div>
+<div class="hero">
+<div><span class="pill">✦ PENSÉ POUR LES COMMERÇANTS & ARTISANS</span>
+<h1>Ton site pro en 2 minutes,<br><i>grâce à l'IA.</i><br>Tu parles, elle construit.</h1>
+<p>Décris ton activité. Choisis ton style. L'IA écrit tes textes, met tes horaires et tes tarifs en valeur, et publie ton site.</p>
+<p><span class="pill">🎁 3 jours d'essai gratuit — sans carte pendant l'essai</span></p>
+<div style="margin-top:14px"><a class="btn" href="#creer">Créer mon site →</a><a class="btn white" href="#demos">Voir la démo</a></div>
+<p class="small">⭐ 4,9/5 • 55+ métiers en 8 familles • Site visible dès aujourd'hui</p></div>
+<div class="demo"><div class="demo-top">● ● ● &nbsp; snackmario.mywebia.fr — Aperçu</div>
+<p style="font-size:11px;letter-spacing:.1em;color:#888;margin:10px 0 0">SNACK • SENEFFE</p><h3>Snack Mario</h3><p style="color:#666;font-size:14px;margin:0">Burgers maison, frites belges, avec le sourire.</p><p><span class="cta">Commander / Appeler</span></p>
+<div style="display:flex;gap:8px;font-size:12px"><span style="background:#fef3c7;padding:6px 10px;border-radius:999px">🍔 Burgers</span><span style="background:#fee2e2;padding:6px 10px;border-radius:999px">🍟 Frites</span><span style="background:#fef9c3;padding:6px 10px;border-radius:999px">⭐ 4,9</span></div>
+<p class="small">Exemple généré avec le style Chaleureux / Artisanal • Modifiable dans le chat IA</p></div>
+</div>
+<div class="wrap">
+<div class="card" id="creer"><h2 style="margin:0">Crée ton site — c'est gratuit à essayer</h2><p class="small">Tu remplis, tu vois ton aperçu, puis tu choisis ton offre avec 3 jours d'essai gratuit.</p>
+<label>Nom de ton commerce</label><input id="nom" placeholder="Ex : Snack Mario, Salon Lumière...">
+<div class="grid2"><div><label>Ton métier — 55+ métiers</label><select id="metier"><option>Snack / Friterie</option><option>Salon de coiffure</option><option>Barbier</option><option>Plombier</option><option>Électricien</option><option>Restaurant</option><option>Pizzeria</option><option>Boulangerie</option><option>Garage auto</option><option>Esthétique / Onglerie</option><option>Coaching / Fitness</option><option>Immobilier</option><option>Autre commerce</option></select></div><div><label>Ta ville</label><input id="ville" placeholder="Ex : Charleroi, Bruxelles..."></div></div>
+<label>Choisis ton style</label><select id="style"><option>Chaleureux / Artisanal</option><option>Moderne Mauve — MyWeb IA</option><option>Élégant Noir & Or</option><option>Frais Vert & Blanc</option><option>Bleu Pro</option><option>Minimal Blanc</option></select>
+<button onclick="generer()" style="width:100%;background:#7c3aed;color:#fff;padding:15px;border:0;border-radius:999px;font-weight:800;font-size:16px;cursor:pointer;margin-top:14px">✨ Voir mon site →</button>
+<div id="preview" class="preview" style="display:none"></div></div>
+
+<div class="card" id="demos"><h2 style="margin:0">Démos — 100% fictives</h2><p class="small">Aucun vrai commerce utilisé sans accord.</p><div class="grid2"><div><b>Snack Mario — Seneffe (fictif)</b><br><span class="small">Menu, commandes WhatsApp, avis 4,9/5</span></div><div><b>Salon Lumière — Bruxelles (fictif)</b><br><span class="small">Réservations, galerie, avis</span></div></div></div>
+
+<div class="card"><h2 style="margin:0">Choisis ton offre — Essai gratuit 3 jours</h2><p class="small">Tu essaies 3 jours. Si tu annules avant 3 jours, tu payes 0€.</p>
+<div class="grid2">
+<div style="border:1px solid #eee;border-radius:16px;padding:18px"><h3 style="margin:0">Essentiel</h3><div class="price">49,99€<span style="font-size:16px">/mois</span></div><p>Site complet • IA • WhatsApp • Avis • Google Maps<br><b>Essai gratuit 3 jours, puis 49,99€/mois</b></p><a class="btn" href="https://buy.stripe.com/aFacMYgov4P36SPfznb7y03" target="_blank" rel="noopener">Choisir Essentiel — 3 jours gratuits</a><p class="small">Paiement sécurisé par Stripe • Sans engagement</p></div>
+<div style="border:2px solid #111;border-radius:16px;padding:18px"><h3 style="margin:0">Pro ⭐ Le plus choisi</h3><div class="price">79,99€<span style="font-size:16px">/mois</span></div><p>Tout Essentiel + aide personnalisée + priorité + optimisation Google<br><b>Essai gratuit 3 jours, puis 79,99€/mois</b></p><a class="btn" style="background:#111" href="https://buy.stripe.com/6oU6oAa074P33GD3QFb7y04" target="_blank" rel="noopener">Choisir Pro — 3 jours gratuits</a><p class="small">Paiement sécurisé par Stripe • Sans engagement</p></div>
+</div></div></div>
+<div class="footer">MyWeb IA • Instagram : @my.web.1 • Sites démo 100% fictifs • Paiement sécurisé par Stripe</div>
+<script>function generer(){var n=document.getElementById('nom').value||'Mon Commerce';var m=document.getElementById('metier').value;var v=document.getElementById('ville').value||'Belgique';var s=document.getElementById('style').value;var e=document.getElementById('preview');e.style.display='block';e.innerHTML='<b>✨ Aperçu de ton site</b><h3 style="margin:8px 0 4px">'+n+'</h3><p style="margin:0;color:#555"><b>'+m+' — '+v+'</b><br>Style : '+s+'</p><p>Bienvenue chez <b>'+n+'</b>. Nous vous accueillons avec le sourire à '+v+'. Découvrez nos services, nos avis clients, et contactez-nous en 1 clic sur WhatsApp.</p><p>⭐ 4,9/5 — 127 avis • 📍 '+v+' • 📞 WhatsApp disponible</p><a class="btn" href="https://buy.stripe.com/aFacMYgov4P36SPfznb7y03" target="_blank" rel="noopener">Publier mon site — Essai gratuit 3 jours</a>';e.scrollIntoView({behavior:'smooth'});}</script>
+</body></html>
